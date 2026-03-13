@@ -1,0 +1,112 @@
+/* Body Styling */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background-color:#111;
+    color:white;
+}
+
+
+/* Header */
+
+header{
+    background:rgb(28, 26, 26);
+    padding:20px;
+    text-align:center;
+}
+
+.image{
+    background-color: black;
+    align-items: center;
+}
+
+
+/* Navigation Bar */
+
+.nav{
+    margin-top:10px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: black;
+    
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:red;
+}
+
+
+/* Sections */
+
+section{
+    padding:40px;
+    text-align:center;
+}
+
+
+/* Movie List */
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:#222;
+    margin:10px auto;
+    padding:10px;
+    width:200px;
+    border-radius:5px;
+}
+
+
+/* Form */
+
+form{
+    background:#222;
+    padding:20px;
+    width:300px;
+    margin:auto;
+    border-radius:10px;
+}
+
+input, textarea{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4444;
+}
+
+
+/* Footer */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
